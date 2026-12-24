@@ -1,0 +1,23 @@
+[project]
+site_name = "My Movement Library"
+site_description = "My exercises, routines, and video reminders"
+# Add the published URL after you create the GitHub repository:
+# site_url = "https://YOUR-NAME.github.io/YOUR-REPOSITORY/"
+nav = [
+  { "Start" = "index.md" },
+  { "Routines" = "generated/routines/index.md" },
+  { "Exercises" = "generated/exercises/index.md" },
+  { "Playlists" = "generated/playlists.md" },
+  { "Using this site" = "using-this-site.md" },
+]
+extra_css = ["assets/site.css"]
+extra_javascript = ["assets/site.js"]
+
+[project.theme]
+language = "en"
+# Full page loads keep the small custom player predictable.
+features = ["navigation.top", "search.highlight", "content.code.copy"]
+
+[project.theme.palette]
+primary = "teal"
+accent = "teal"

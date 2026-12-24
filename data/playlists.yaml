@@ -1,0 +1,14 @@
+# Edit this file, then run: uv run python scripts/site.py generate
+playlists:
+- id: morning-mobility
+  title: Morning mobility
+  summary: Add the YouTube playlist you want for this activity.
+  url: null
+- id: gym-session
+  title: Gym session
+  summary: Add the YouTube playlist you want for this activity.
+  url: null
+- id: balance-and-footwork
+  title: Balance & footwork
+  summary: Add the YouTube playlist you want for this activity.
+  url: null

@@ -1,0 +1,60 @@
+# Edit this file, then run: uv run python scripts/site.py generate
+routines:
+- id: morning-mobility
+  title: Morning mobility
+  summary: 'Starter collection: replace this order with your preferred morning routine.'
+  exercises:
+  - my-warm-up
+  - my-upper-back-mobility
+  - my-shoulder-mobility
+  - my-hip-mobility
+  playlist_ids:
+  - morning-mobility
+- id: gym-session
+  title: Gym session
+  summary: Starter collection for keeping gym reminders together.
+  exercises:
+  - my-warm-up
+  - my-leg-strength
+  - my-pulling-exercise
+  - my-cool-down
+  playlist_ids:
+  - gym-session
+- id: balance-and-footwork
+  title: Balance & footwork
+  summary: Starter collection for the balance and coordination exercises you choose.
+  exercises:
+  - my-balance-practice
+  - my-footwork-practice
+  playlist_ids:
+  - balance-and-footwork
+
+- id: knee-strength
+  title: Knee Strength
+  summary: 'Will Harlow knee strengthing exercises'
+  exercises:
+  - knee-extension
+
+  playlist_ids:
+  - morning-mobility
+
+# Walking-video additions
+- id: harlow-walking-strength-selection
+  title: Walking strength — four selected exercises
+  summary: Your four-exercise selection from Will Harlow's walking video, in source order. His full five-exercise routine also includes hip flexion; this selection omits it. Follow the demonstration links for technique and choose an appropriate level.
+  exercises:
+  - harlow-walk-single-leg-dip
+  - harlow-walk-tibialis-raise
+  - harlow-walk-forward-lean-calf-raise
+  - harlow-walk-standing-hip-extension
+  playlist_ids: []
+
+# Stair-video additions
+- id: harlow-step-down-three
+  title: Step-down three — Will Harlow
+  summary: The presenter's three-exercise sequence for practising controlled lowering. His suggested schedule is once daily, with five repetitions per side. Use appropriate support and a manageable height; this is a video reference, not a personalized exercise prescription.
+  exercises:
+  - harlow-stairs-two-up-one-down
+  - harlow-stairs-sideways-step-down
+  - harlow-stairs-heel-tap
+  playlist_ids: []

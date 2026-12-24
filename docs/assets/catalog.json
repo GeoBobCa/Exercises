@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "exercises": [
+    {
+      "id": "seated-movement-sample",
+      "title": "Seated movement — sample video",
+      "category": "Video example",
+      "summary": "A working full-video example from West Suffolk NHS Foundation Trust. Replace it with your preferred demonstration.",
+      "instructions": [],
+      "dose": "My chosen duration",
+      "equipment": "As shown in the video",
+      "favorite": true,
+      "video": {
+        "video_id": "vbXJGR4zd4o",
+        "start": 0,
+        "end": null,
+        "watch_url": "https://www.youtube.com/watch?v=vbXJGR4zd4o&t=0",
+        "embed_url": "https://www.youtube-nocookie.com/embed/vbXJGR4zd4o?start=0&playsinline=1&autoplay=1&rel=0"
+      },
+      "notes": "This is a media example, not a personalized routine. No exercise-specific timestamp has been assumed."
+    },
+    {
+      "id": "my-warm-up",
+      "title": "My warm-up",
+      "category": "Preparation",
+      "summary": "Starter entry — add the exercise and demonstration you use.",
+      "instructions": [],
+      "dose": "Add my preferred repetitions or duration",
+      "equipment": "Add my equipment",
+      "favorite": true,
+      "video": null,
+      "notes": ""
+    },
+    {
+      "id": "my-upper-back-mobility",
+      "title": "My upper-back mobility",
+      "category": "Mobility",
+      "summary": "Starter entry — add the exercise and demonstration you use.",
+      "instructions": [],
+      "dose": "Add my preferred repetitions or duration",
+      "equipment": "Add my equipment",
+      "favorite": false,
+      "video": null,
+      "notes": ""
+    },
+    {
+      "id": "my-shoulder-mobility",
+      "title": "My shoulder mobility",
+      "category": "Mobility",
+      "summary": "Starter entry — add the exercise and demonstration you use.",
+      "instructions": [],
+      "dose": "Add my preferred repetitions or duration",
+      "equipment": "Add my equipment",
+      "favorite": false,
+      "video": null,
+      "notes": ""
+    },
+    {
+      "id": "my-hip-mobility",
+      "title": "My hip mobility",
+      "category": "Mobility",
+      "summary": "Starter entry — add the exercise and demonstration you use.",
+      "instructions": [],
+      "dose": "Add my preferred repetitions or duration",
+      "equipment": "Add my equipment",
+      "favorite": false,
+      "video": null,
+      "notes": ""
+    },
+    {
+      "id": "my-balance-practice",
+      "title": "My balance practice",
+      "category": "Balance",
+      "summary": "Starter entry — add the exercise and demonstration you use.",
+      "instructions": [],
+      "dose": "Add my preferred repetitions or duration",
+      "equipment": "Add my equipment",
+      "favorite": true,
+      "video": null,
+      "notes": ""
+    },
+    {
+      "id": "my-footwork-practice",
+      "title": "My footwork practice",
+      "category": "Coordination",
+      "summary": "Starter entry — add the exercise and demonstration you use.",
+      "instructions": [],
+      "dose": "Add my preferred repetitions or duration",
+      "equipment": "Add my equipment",
+      "favorite": false,
+      "video": null,
+      "notes": ""
+    },
+    {
+      "id": "my-leg-strength",
+      "title": "My leg strength",
+      "category": "Strength",
+      "summary": "Starter entry — add the exercise and demonstration you use.",
+      "instructions": [],
+      "dose": "Add my preferred repetitions or duration",
+      "equipment": "Add my equipment",
+      "favorite": false,
+      "video": null,
+      "notes": ""
+    },
+    {
+      "id": "my-pulling-exercise",
+      "title": "My pulling exercise",
+      "category": "Strength",
+      "summary": "Starter entry — add the exercise and demonstration you use.",
+      "instructions": [],
+      "dose": "Add my preferred repetitions or duration",
+      "equipment": "Add my equipment",
+      "favorite": false,
+      "video": null,
+      "notes": ""
+    },
+    {
+      "id": "my-cool-down",
+      "title": "My cool-down",
+      "category": "Recovery",
+      "summary": "Starter entry — add the exercise and demonstration you use.",
+      "instructions": [],
+      "dose": "Add my preferred repetitions or duration",
+      "equipment": "Add my equipment",
+      "favorite": false,
+      "video": null,
+      "notes": ""
+    },
+    {
+      "id": "knee-extension",
+      "title": "My cool-down",
+      "category": "Recovery",
+      "summary": "Starter entry — add the exercise and demonstration you use.",
+      "instructions": [],
+      "dose": "Add my preferred repetitions or duration",
+      "equipment": "Add my equipment",
+      "favorite": false,
+      "video": {
+        "video_id": "qiWPDDCgo3s",
+        "start": 64,
+        "end": null,
+        "watch_url": "https://www.youtube.com/watch?v=qiWPDDCgo3s&t=64",
+        "embed_url": "https://www.youtube-nocookie.com/embed/qiWPDDCgo3s?start=64&playsinline=1&autoplay=1&rel=0"
+      },
+      "notes": ""
+    },
+    {
+      "id": "harlow-walk-tibialis-raise",
+      "title": "Tibialis raise — shin-muscle activation",
+      "category": "Walking strength",
+      "instructions": [
+        "Lean back against a wall, shoulders and bottom supported; feet about 30 cm forward.",
+        "Keep heels grounded. Raise toes, hold briefly, then lower slowly."
+      ],
+      "dose": "Presenter: 10–20 repetitions; hold the raised position for about 2 seconds.",
+      "equipment": "Wall; comfortable shoes",
+      "favorite": true,
+      "video": {
+        "video_id": "39bpBOuinQ8",
+        "start": 350,
+        "end": 411,
+        "watch_url": "https://www.youtube.com/watch?v=39bpBOuinQ8&t=350",
+        "embed_url": "https://www.youtube-nocookie.com/embed/39bpBOuinQ8?start=350&playsinline=1&autoplay=1&rel=0&end=411"
+      },
+      "notes": "Keep legs straight. Moving feet farther from the wall is the demonstrated progression."
+    },
+    {
+      "id": "harlow-walk-forward-lean-calf-raise",
+      "title": "Forward-lean calf raise — walking video",
+      "category": "Walking strength",
+      "instructions": [
+        "Support hands against a wall or worktop. Lean forward with your body straight.",
+        "Rise onto toes, then lower heels slowly."
+      ],
+      "dose": "Presenter: 10–20 repetitions.",
+      "equipment": "Wall or stable worktop",
+      "favorite": false,
+      "video": {
+        "video_id": "39bpBOuinQ8",
+        "start": 480,
+        "end": 566,
+        "watch_url": "https://www.youtube.com/watch?v=39bpBOuinQ8&t=480",
+        "embed_url": "https://www.youtube-nocookie.com/embed/39bpBOuinQ8?start=480&playsinline=1&autoplay=1&rel=0&end=566"
+      },
+      "notes": "Optional single-leg progression at 9:13; match repetitions between sides."
+    },
+    {
+      "id": "harlow-walk-standing-hip-extension",
+      "title": "Standing hip extension",
+      "category": "Walking strength",
+      "instructions": [
+        "Stand upright with stable support. Move one leg backward while keeping your trunk still.",
+        "Squeeze the buttock, then return. Avoid arching or leaning your back."
+      ],
+      "dose": "Presenter: 10–20 repetitions per side; progress toward 2 sets.",
+      "equipment": "Stable support; optional resistance loop",
+      "favorite": false,
+      "video": {
+        "video_id": "39bpBOuinQ8",
+        "start": 645,
+        "end": 739,
+        "watch_url": "https://www.youtube.com/watch?v=39bpBOuinQ8&t=645",
+        "embed_url": "https://www.youtube-nocookie.com/embed/39bpBOuinQ8?start=645&playsinline=1&autoplay=1&rel=0&end=739"
+      },
+      "notes": "Use a small movement. Optional ankle-band progression begins at 11:54."
+    },
+    {
+      "id": "harlow-walk-single-leg-dip",
+      "title": "Supported single-leg dip",
+      "category": "Walking strength",
+      "instructions": [
+        "Hold stable support with both hands and lift one foot.",
+        "Send hips backward, bend the supporting knee slightly, pause, then rise."
+      ],
+      "dose": "Presenter's stated target: 8–12 repetitions per leg.",
+      "equipment": "Stable chair back or fixed support",
+      "favorite": false,
+      "video": {
+        "video_id": "39bpBOuinQ8",
+        "start": 207,
+        "end": 269,
+        "watch_url": "https://www.youtube.com/watch?v=39bpBOuinQ8&t=207",
+        "embed_url": "https://www.youtube-nocookie.com/embed/39bpBOuinQ8?start=207&playsinline=1&autoplay=1&rel=0&end=269"
+      },
+      "notes": "A shallow dip, not a full squat. Avoid painful movements."
+    },
+    {
+      "id": "harlow-stairs-two-up-one-down",
+      "title": "Two up, one down — controlled chair lowering",
+      "category": "Stair control",
+      "instructions": [
+        "Stand from a chair using both legs. Transfer weight onto one leg.",
+        "Lower slowly back to the seat using that leg, then reset with both feet."
+      ],
+      "dose": "Presenter: 5 repetitions on one leg, then 5 on the other.",
+      "equipment": "Stable dining chair; optional firmly placed towels to raise the seat",
+      "favorite": true,
+      "video": {
+        "video_id": "jbLhUNm-nOo",
+        "start": 110,
+        "end": 177,
+        "watch_url": "https://www.youtube.com/watch?v=jbLhUNm-nOo&t=110",
+        "embed_url": "https://www.youtube-nocookie.com/embed/jbLhUNm-nOo?start=110&playsinline=1&autoplay=1&rel=0&end=177"
+      },
+      "notes": "Raise the seat if needed; a small, controlled lowering range is the demonstrated easier version. Keep the seat and towels stable."
+    },
+    {
+      "id": "harlow-stairs-sideways-step-down",
+      "title": "Sideways step-down",
+      "category": "Stair control",
+      "instructions": [
+        "Stand sideways beside the bottom step, using the handrail for balance. Place the nearer foot on the step and push up.",
+        "Move hips backward and bend the supporting knee, lowering the free foot to the floor slowly; push back up."
+      ],
+      "dose": "Presenter: 5 repetitions per side, taking 3–4 seconds to lower.",
+      "equipment": "Bottom step and secure handrail",
+      "favorite": false,
+      "video": {
+        "video_id": "jbLhUNm-nOo",
+        "start": 188,
+        "end": 254,
+        "watch_url": "https://www.youtube.com/watch?v=jbLhUNm-nOo&t=188",
+        "embed_url": "https://www.youtube-nocookie.com/embed/jbLhUNm-nOo?start=188&playsinline=1&autoplay=1&rel=0&end=254"
+      },
+      "notes": "Turn around to work the other side. Keep the lowering deliberate and controlled."
+    },
+    {
+      "id": "harlow-stairs-heel-tap",
+      "title": "Heel tap from a step",
+      "category": "Stair control",
+      "instructions": [
+        "Stand on the bottom step facing outward, with the handrail available.",
+        "Lower the free heel to touch the floor lightly, then rise without transferring full weight onto that heel."
+      ],
+      "dose": "Presenter: 5 repetitions on one side, then 5 on the other.",
+      "equipment": "Bottom step and secure handrail",
+      "favorite": false,
+      "video": {
+        "video_id": "jbLhUNm-nOo",
+        "start": 255,
+        "end": 309,
+        "watch_url": "https://www.youtube.com/watch?v=jbLhUNm-nOo&t=255",
+        "embed_url": "https://www.youtube-nocookie.com/embed/jbLhUNm-nOo?start=255&playsinline=1&autoplay=1&rel=0&end=309"
+      },
+      "notes": "The leg remaining on the step controls the lowering and return; the other heel only taps."
+    }
+  ],
+  "routines": [
+    {
+      "id": "morning-mobility",
+      "title": "Morning mobility",
+      "summary": "Starter collection: replace this order with your preferred morning routine.",
+      "exercises": [
+        "my-warm-up",
+        "my-upper-back-mobility",
+        "my-shoulder-mobility",
+        "my-hip-mobility"
+      ],
+      "playlist_ids": [
+        "morning-mobility"
+      ]
+    },
+    {
+      "id": "gym-session",
+      "title": "Gym session",
+      "summary": "Starter collection for keeping gym reminders together.",
+      "exercises": [
+        "my-warm-up",
+        "my-leg-strength",
+        "my-pulling-exercise",
+        "my-cool-down"
+      ],
+      "playlist_ids": [
+        "gym-session"
+      ]
+    },
+    {
+      "id": "balance-and-footwork",
+      "title": "Balance & footwork",
+      "summary": "Starter collection for the balance and coordination exercises you choose.",
+      "exercises": [
+        "my-balance-practice",
+        "my-footwork-practice"
+      ],
+      "playlist_ids": [
+        "balance-and-footwork"
+      ]
+    },
+    {
+      "id": "knee-strength",
+      "title": "Knee Strength",
+      "summary": "Will Harlow knee strengthing exercises",
+      "exercises": [
+        "knee-extension"
+      ],
+      "playlist_ids": [
+        "morning-mobility"
+      ]
+    },
+    {
+      "id": "harlow-walking-strength-selection",
+      "title": "Walking strength — four selected exercises",
+      "summary": "Your four-exercise selection from Will Harlow's walking video, in source order. His full five-exercise routine also includes hip flexion; this selection omits it. Follow the demonstration links for technique and choose an appropriate level.",
+      "exercises": [
+        "harlow-walk-single-leg-dip",
+        "harlow-walk-tibialis-raise",
+        "harlow-walk-forward-lean-calf-raise",
+        "harlow-walk-standing-hip-extension"
+      ],
+      "playlist_ids": []
+    },
+    {
+      "id": "harlow-step-down-three",
+      "title": "Step-down three — Will Harlow",
+      "summary": "The presenter's three-exercise sequence for practising controlled lowering. His suggested schedule is once daily, with five repetitions per side. Use appropriate support and a manageable height; this is a video reference, not a personalized exercise prescription.",
+      "exercises": [
+        "harlow-stairs-two-up-one-down",
+        "harlow-stairs-sideways-step-down",
+        "harlow-stairs-heel-tap"
+      ],
+      "playlist_ids": []
+    }
+  ],
+  "playlists": [
+    {
+      "id": "morning-mobility",
+      "title": "Morning mobility",
+      "summary": "Add the YouTube playlist you want for this activity.",
+      "url": null,
+      "watch_url": null,
+      "embed_url": null
+    },
+    {
+      "id": "gym-session",
+      "title": "Gym session",
+      "summary": "Add the YouTube playlist you want for this activity.",
+      "url": null,
+      "watch_url": null,
+      "embed_url": null
+    },
+    {
+      "id": "balance-and-footwork",
+      "title": "Balance & footwork",
+      "summary": "Add the YouTube playlist you want for this activity.",
+      "url": null,
+      "watch_url": null,
+      "embed_url": null
+    }
+  ]
+}
