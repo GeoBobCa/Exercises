@@ -2,12 +2,17 @@
 routines:
 - id: morning-mobility
   title: Morning mobility
-  summary: 'Starter collection: replace this order with your preferred morning routine.'
+  summary: Existing mobility reminders followed by five Oscar Moves demonstrations. Select comfortable ranges; video doses are the presenter’s guidance, not an individual prescription.
   exercises:
   - my-warm-up
   - my-upper-back-mobility
   - my-shoulder-mobility
   - my-hip-mobility
+  - oscar-sciatic-nerve-glide
+  - oscar-supported-deep-squat
+  - oscar-couch-stretch
+  - oscar-stick-overhead-rotations
+  - oscar-cossack-squat
   playlist_ids:
   - morning-mobility
 - id: gym-session
@@ -28,17 +33,13 @@ routines:
   - my-footwork-practice
   playlist_ids:
   - balance-and-footwork
-
 - id: knee-strength
   title: Knee Strength
-  summary: 'Will Harlow knee strengthing exercises'
+  summary: Will Harlow knee strengthing exercises
   exercises:
   - knee-extension
-
   playlist_ids:
   - morning-mobility
-
-# Walking-video additions
 - id: harlow-walking-strength-selection
   title: Walking strength — four selected exercises
   summary: Your four-exercise selection from Will Harlow's walking video, in source order. His full five-exercise routine also includes hip flexion; this selection omits it. Follow the demonstration links for technique and choose an appropriate level.
@@ -48,8 +49,6 @@ routines:
   - harlow-walk-forward-lean-calf-raise
   - harlow-walk-standing-hip-extension
   playlist_ids: []
-
-# Stair-video additions
 - id: harlow-step-down-three
   title: Step-down three — Will Harlow
   summary: The presenter's three-exercise sequence for practising controlled lowering. His suggested schedule is once daily, with five repetitions per side. Use appropriate support and a manageable height; this is a video reference, not a personalized exercise prescription.

@@ -284,18 +284,123 @@
         "embed_url": "https://www.youtube-nocookie.com/embed/jbLhUNm-nOo?start=255&playsinline=1&autoplay=1&rel=0&end=309"
       },
       "notes": "The leg remaining on the step controls the lowering and return; the other heel only taps."
+    },
+    {
+      "id": "oscar-sciatic-nerve-glide",
+      "title": "Sciatic nerve glide",
+      "category": "Mobility",
+      "instructions": [
+        "Lie down, support one leg with your hands, and gently straighten then bend its knee.",
+        "Pause briefly at a light stretch; keep moving rather than holding a strong stretch."
+      ],
+      "dose": "Presenter: 1–2 minutes of gentle repetitions.",
+      "equipment": "Floor space or mat",
+      "favorite": false,
+      "video": {
+        "video_id": "WL6VSc5XQ-8",
+        "start": 54,
+        "end": 83,
+        "watch_url": "https://www.youtube.com/watch?v=WL6VSc5XQ-8&t=54",
+        "embed_url": "https://www.youtube-nocookie.com/embed/WL6VSc5XQ-8?start=54&playsinline=1&autoplay=1&rel=0&end=83"
+      },
+      "notes": "A nerve-gliding movement, not a sustained hamstring stretch. Stop if it provokes pain or tingling."
+    },
+    {
+      "id": "oscar-supported-deep-squat",
+      "title": "Supported deep squat with hip swivel",
+      "category": "Mobility",
+      "instructions": [
+        "Set feet slightly wider than hip-width. Lower into a comfortable squat, using support if needed.",
+        "Explore small side-to-side movements without forcing depth."
+      ],
+      "dose": "Presenter: about 30 seconds, for 2–3 sets.",
+      "equipment": "Stable support if needed",
+      "favorite": false,
+      "video": {
+        "video_id": "WL6VSc5XQ-8",
+        "start": 107,
+        "end": 139,
+        "watch_url": "https://www.youtube.com/watch?v=WL6VSc5XQ-8&t=107",
+        "embed_url": "https://www.youtube-nocookie.com/embed/WL6VSc5XQ-8?start=107&playsinline=1&autoplay=1&rel=0&end=139"
+      },
+      "notes": "Use a manageable depth and secure support."
+    },
+    {
+      "id": "oscar-couch-stretch",
+      "title": "Couch stretch — front of hip and thigh",
+      "category": "Mobility",
+      "instructions": [
+        "Use the couch-or-wall kneeling-lunge setup demonstrated in the video. Slowly bring your torso upright.",
+        "Stay at a comfortable stretch and breathe normally."
+      ],
+      "dose": "Presenter: 1–2 minutes per leg.",
+      "equipment": "Couch or wall; comfortable kneeling surface",
+      "favorite": false,
+      "video": {
+        "video_id": "WL6VSc5XQ-8",
+        "start": 163,
+        "end": 197,
+        "watch_url": "https://www.youtube.com/watch?v=WL6VSc5XQ-8&t=163",
+        "embed_url": "https://www.youtube-nocookie.com/embed/WL6VSc5XQ-8?start=163&playsinline=1&autoplay=1&rel=0&end=197"
+      },
+      "notes": "Review the linked setup before attempting; avoid painful kneeling or forcing the position."
+    },
+    {
+      "id": "oscar-stick-overhead-rotations",
+      "title": "Stick overhead rotations",
+      "category": "Mobility",
+      "instructions": [
+        "Grip a stick, towel, or band wider than shoulder-width. Slowly lift it over your head and return.",
+        "Stay within comfortable shoulder movement; do not force the implement behind you."
+      ],
+      "dose": "Presenter: approximately 1–2 minutes.",
+      "equipment": "Stick, towel, or resistance band",
+      "favorite": false,
+      "video": {
+        "video_id": "WL6VSc5XQ-8",
+        "start": 230,
+        "end": 264,
+        "watch_url": "https://www.youtube.com/watch?v=WL6VSc5XQ-8&t=230",
+        "embed_url": "https://www.youtube-nocookie.com/embed/WL6VSc5XQ-8?start=230&playsinline=1&autoplay=1&rel=0&end=264"
+      },
+      "notes": "Choose a wide, comfortable grip, especially when your neck or shoulders are sore."
+    },
+    {
+      "id": "oscar-cossack-squat",
+      "title": "Cossack squat — inner-thigh mobility",
+      "category": "Mobility",
+      "instructions": [
+        "Take a wide stance and shift gently side to side, bending one knee while the other leg stays straighter.",
+        "Use hand support and remain higher if needed."
+      ],
+      "dose": "Presenter: about 5 controlled repetitions per side, for 2 sets.",
+      "equipment": "Clear floor space",
+      "favorite": false,
+      "video": {
+        "video_id": "WL6VSc5XQ-8",
+        "start": 280,
+        "end": 328,
+        "watch_url": "https://www.youtube.com/watch?v=WL6VSc5XQ-8&t=280",
+        "embed_url": "https://www.youtube-nocookie.com/embed/WL6VSc5XQ-8?start=280&playsinline=1&autoplay=1&rel=0&end=328"
+      },
+      "notes": "Use a gentle inner-thigh stretch rather than an overwhelming one."
     }
   ],
   "routines": [
     {
       "id": "morning-mobility",
       "title": "Morning mobility",
-      "summary": "Starter collection: replace this order with your preferred morning routine.",
+      "summary": "Existing mobility reminders followed by five Oscar Moves demonstrations. Select comfortable ranges; video doses are the presenter’s guidance, not an individual prescription.",
       "exercises": [
         "my-warm-up",
         "my-upper-back-mobility",
         "my-shoulder-mobility",
-        "my-hip-mobility"
+        "my-hip-mobility",
+        "oscar-sciatic-nerve-glide",
+        "oscar-supported-deep-squat",
+        "oscar-couch-stretch",
+        "oscar-stick-overhead-rotations",
+        "oscar-cossack-squat"
       ],
       "playlist_ids": [
         "morning-mobility"

@@ -2,7 +2,7 @@
 
 <h1>Morning mobility</h1>
 
-<p>Starter collection: replace this order with your preferred morning routine.</p><div class="routine-overview"><h2>Exercises in this routine</h2><ul><li><a href="#exercise-my-warm-up">My warm-up</a></li><li><a href="#exercise-my-upper-back-mobility">My upper-back mobility</a></li><li><a href="#exercise-my-shoulder-mobility">My shoulder mobility</a></li><li><a href="#exercise-my-hip-mobility">My hip mobility</a></li></ul></div><p class="quiet">Details and demonstrations follow below.</p><section class="routine-step"><h2 id="exercise-my-warm-up">1. My warm-up</h2><p class="eyebrow">Preparation</p>
+<p>Existing mobility reminders followed by five Oscar Moves demonstrations. Select comfortable ranges; video doses are the presenter’s guidance, not an individual prescription.</p><div class="routine-overview"><h2>Exercises in this routine</h2><ul><li><a href="#exercise-my-warm-up">My warm-up</a></li><li><a href="#exercise-my-upper-back-mobility">My upper-back mobility</a></li><li><a href="#exercise-my-shoulder-mobility">My shoulder mobility</a></li><li><a href="#exercise-my-hip-mobility">My hip mobility</a></li><li><a href="#exercise-oscar-sciatic-nerve-glide">Sciatic nerve glide</a></li><li><a href="#exercise-oscar-supported-deep-squat">Supported deep squat with hip swivel</a></li><li><a href="#exercise-oscar-couch-stretch">Couch stretch — front of hip and thigh</a></li><li><a href="#exercise-oscar-stick-overhead-rotations">Stick overhead rotations</a></li><li><a href="#exercise-oscar-cossack-squat">Cossack squat — inner-thigh mobility</a></li></ul></div><p class="quiet">Details and demonstrations follow below.</p><section class="routine-step"><h2 id="exercise-my-warm-up">1. My warm-up</h2><p class="eyebrow">Preparation</p>
 <p>Starter entry — add the exercise and demonstration you use.</p>
 <p class="callout"><strong>My amount:</strong> Add my preferred repetitions or duration</p>
 <p><strong>Equipment:</strong> Add my equipment</p>
@@ -22,4 +22,39 @@
 <p class="callout"><strong>My amount:</strong> Add my preferred repetitions or duration</p>
 <p><strong>Equipment:</strong> Add my equipment</p>
 <p class="quiet">Your instructions can go here.</p>
-<p class="callout">No demonstration linked yet.</p><a class="action secondary" href="../exercises/my-hip-mobility.md">Exercise details</a></section><section class="playlist-block"><h2>Morning mobility</h2><p>Add the YouTube playlist you want for this activity.</p><p class="callout">No playlist linked yet.</p></section>
+<p class="callout">No demonstration linked yet.</p><a class="action secondary" href="../exercises/my-hip-mobility.md">Exercise details</a></section><section class="routine-step"><h2 id="exercise-oscar-sciatic-nerve-glide">5. Sciatic nerve glide</h2><p class="eyebrow">Mobility</p>
+<p></p>
+<p class="callout"><strong>My amount:</strong> Presenter: 1–2 minutes of gentle repetitions.</p>
+<p><strong>Equipment:</strong> Floor space or mat</p>
+<h2>My reminders</h2><ol><li>Lie down, support one leg with your hands, and gently straighten then bend its knee.</li><li>Pause briefly at a light stretch; keep moving rather than holding a strong stretch.</li></ol>
+<div class="video-shell" data-video-src="https://www.youtube-nocookie.com/embed/WL6VSc5XQ-8?start=54&amp;playsinline=1&amp;autoplay=1&amp;rel=0&amp;end=83" data-video-title="Sciatic nerve glide"><button class="action play-video" type="button">Watch from 0:54</button><p class="video-hint">Tap to load the YouTube player.</p></div><div class="actions"><a class="action secondary" href="https://www.youtube.com/watch?v=WL6VSc5XQ-8&amp;t=54" target="_blank" rel="noopener noreferrer">Open in YouTube</a></div>
+<p class="quiet">Demonstration ends at 1:23 in the embedded player. The YouTube link opens at the start and continues normally.</p>
+<h2>Notes</h2><p class="preserve-lines">A nerve-gliding movement, not a sustained hamstring stretch. Stop if it provokes pain or tingling.</p><a class="action secondary" href="../exercises/oscar-sciatic-nerve-glide.md">Exercise details</a></section><section class="routine-step"><h2 id="exercise-oscar-supported-deep-squat">6. Supported deep squat with hip swivel</h2><p class="eyebrow">Mobility</p>
+<p></p>
+<p class="callout"><strong>My amount:</strong> Presenter: about 30 seconds, for 2–3 sets.</p>
+<p><strong>Equipment:</strong> Stable support if needed</p>
+<h2>My reminders</h2><ol><li>Set feet slightly wider than hip-width. Lower into a comfortable squat, using support if needed.</li><li>Explore small side-to-side movements without forcing depth.</li></ol>
+<div class="video-shell" data-video-src="https://www.youtube-nocookie.com/embed/WL6VSc5XQ-8?start=107&amp;playsinline=1&amp;autoplay=1&amp;rel=0&amp;end=139" data-video-title="Supported deep squat with hip swivel"><button class="action play-video" type="button">Watch from 1:47</button><p class="video-hint">Tap to load the YouTube player.</p></div><div class="actions"><a class="action secondary" href="https://www.youtube.com/watch?v=WL6VSc5XQ-8&amp;t=107" target="_blank" rel="noopener noreferrer">Open in YouTube</a></div>
+<p class="quiet">Demonstration ends at 2:19 in the embedded player. The YouTube link opens at the start and continues normally.</p>
+<h2>Notes</h2><p class="preserve-lines">Use a manageable depth and secure support.</p><a class="action secondary" href="../exercises/oscar-supported-deep-squat.md">Exercise details</a></section><section class="routine-step"><h2 id="exercise-oscar-couch-stretch">7. Couch stretch — front of hip and thigh</h2><p class="eyebrow">Mobility</p>
+<p></p>
+<p class="callout"><strong>My amount:</strong> Presenter: 1–2 minutes per leg.</p>
+<p><strong>Equipment:</strong> Couch or wall; comfortable kneeling surface</p>
+<h2>My reminders</h2><ol><li>Use the couch-or-wall kneeling-lunge setup demonstrated in the video. Slowly bring your torso upright.</li><li>Stay at a comfortable stretch and breathe normally.</li></ol>
+<div class="video-shell" data-video-src="https://www.youtube-nocookie.com/embed/WL6VSc5XQ-8?start=163&amp;playsinline=1&amp;autoplay=1&amp;rel=0&amp;end=197" data-video-title="Couch stretch — front of hip and thigh"><button class="action play-video" type="button">Watch from 2:43</button><p class="video-hint">Tap to load the YouTube player.</p></div><div class="actions"><a class="action secondary" href="https://www.youtube.com/watch?v=WL6VSc5XQ-8&amp;t=163" target="_blank" rel="noopener noreferrer">Open in YouTube</a></div>
+<p class="quiet">Demonstration ends at 3:17 in the embedded player. The YouTube link opens at the start and continues normally.</p>
+<h2>Notes</h2><p class="preserve-lines">Review the linked setup before attempting; avoid painful kneeling or forcing the position.</p><a class="action secondary" href="../exercises/oscar-couch-stretch.md">Exercise details</a></section><section class="routine-step"><h2 id="exercise-oscar-stick-overhead-rotations">8. Stick overhead rotations</h2><p class="eyebrow">Mobility</p>
+<p></p>
+<p class="callout"><strong>My amount:</strong> Presenter: approximately 1–2 minutes.</p>
+<p><strong>Equipment:</strong> Stick, towel, or resistance band</p>
+<h2>My reminders</h2><ol><li>Grip a stick, towel, or band wider than shoulder-width. Slowly lift it over your head and return.</li><li>Stay within comfortable shoulder movement; do not force the implement behind you.</li></ol>
+<div class="video-shell" data-video-src="https://www.youtube-nocookie.com/embed/WL6VSc5XQ-8?start=230&amp;playsinline=1&amp;autoplay=1&amp;rel=0&amp;end=264" data-video-title="Stick overhead rotations"><button class="action play-video" type="button">Watch from 3:50</button><p class="video-hint">Tap to load the YouTube player.</p></div><div class="actions"><a class="action secondary" href="https://www.youtube.com/watch?v=WL6VSc5XQ-8&amp;t=230" target="_blank" rel="noopener noreferrer">Open in YouTube</a></div>
+<p class="quiet">Demonstration ends at 4:24 in the embedded player. The YouTube link opens at the start and continues normally.</p>
+<h2>Notes</h2><p class="preserve-lines">Choose a wide, comfortable grip, especially when your neck or shoulders are sore.</p><a class="action secondary" href="../exercises/oscar-stick-overhead-rotations.md">Exercise details</a></section><section class="routine-step"><h2 id="exercise-oscar-cossack-squat">9. Cossack squat — inner-thigh mobility</h2><p class="eyebrow">Mobility</p>
+<p></p>
+<p class="callout"><strong>My amount:</strong> Presenter: about 5 controlled repetitions per side, for 2 sets.</p>
+<p><strong>Equipment:</strong> Clear floor space</p>
+<h2>My reminders</h2><ol><li>Take a wide stance and shift gently side to side, bending one knee while the other leg stays straighter.</li><li>Use hand support and remain higher if needed.</li></ol>
+<div class="video-shell" data-video-src="https://www.youtube-nocookie.com/embed/WL6VSc5XQ-8?start=280&amp;playsinline=1&amp;autoplay=1&amp;rel=0&amp;end=328" data-video-title="Cossack squat — inner-thigh mobility"><button class="action play-video" type="button">Watch from 4:40</button><p class="video-hint">Tap to load the YouTube player.</p></div><div class="actions"><a class="action secondary" href="https://www.youtube.com/watch?v=WL6VSc5XQ-8&amp;t=280" target="_blank" rel="noopener noreferrer">Open in YouTube</a></div>
+<p class="quiet">Demonstration ends at 5:28 in the embedded player. The YouTube link opens at the start and continues normally.</p>
+<h2>Notes</h2><p class="preserve-lines">Use a gentle inner-thigh stretch rather than an overwhelming one.</p><a class="action secondary" href="../exercises/oscar-cossack-squat.md">Exercise details</a></section><section class="playlist-block"><h2>Morning mobility</h2><p>Add the YouTube playlist you want for this activity.</p><p class="callout">No playlist linked yet.</p></section>
